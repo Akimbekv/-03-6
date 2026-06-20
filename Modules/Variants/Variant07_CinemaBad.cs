@@ -44,5 +44,6 @@ public class Variant07_BoxOfficeBad
         s.Seats[row, seat] = true;
         Console.WriteLine("Ticket sold for " + price);
         return "ok";
+        
     }
 }
